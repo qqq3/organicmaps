@@ -949,6 +949,7 @@ fa:میکده|کاباره
 amenity-cafe|@category_eat
 en:3Cafe|3restaurant|U+2615|U+1F356|U+1F357|U+1F35A|U+1F35B|U+1F35C|U+1F35D|U+1F363|U+1F366|U+1F367|U+1F368|U+1F369|U+1F370|U+1F372|U+1F374|U+1F377|U+1F60B|U+1F375|coffee|cafeteria
 ru:3Кафе|3ресторан|кофейня|кофе
+be:3Кавярня|кафэ
 bg:3Кафе|3ресторант|кафене
 ar:مقهى|مطعم|طعام|قهوة|كافتيريا
 ca:Cafè|Cafeteria
@@ -1688,7 +1689,7 @@ en:Bookstore|bookshop|3books|U+1F4D6|U+1F4DA|U+1F4D9|U+1F4D8|U+1F4D7|U+1F4D5
 ru:Книжный|3книги
 bg:3Книжарница|книги
 ar:مكتبة لبيع الكتب|متجر
-be:Кнігі
+be:4Кнігарня|кнігі
 cs:Knihkupectví
 da:Boghandel|boghandler|boglade
 fi:Kirjakauppa
@@ -16067,6 +16068,7 @@ mr:अशासकीय संस्था|NGO
 shop-erotic|@shop
 en:4Erotic|4Adult|3Sex
 ru:4Секс-шоп|5Интимный
+be:4Секс-шоп|5Інтым крама
 bg:4Секс-шоп|Еротика|4Еротичен
 ar:متجر منتجات جنسية
 cs:Obchod s erotickými pomůckami
